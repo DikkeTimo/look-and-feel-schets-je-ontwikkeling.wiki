@@ -1,4 +1,4 @@
-* :mag_right: [Analyse](https://github.com/look-and-feel-schets-je-ontwikkeling/wiki/Analyse)
+* :mag_right: [Analyse](https://github.com/DikkeTimo/look-and-feel-schets-je-ontwikkeling/wiki/Analyse)
 
 * :clipboard: [Ontwerpen](https://github.com/DikkeTimo/look-and-feel-schets-je-ontwikkeling/wiki/Ontwerpen)
 
